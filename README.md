@@ -50,6 +50,11 @@ Install dependencies and create the virtual environment:
 ```bash
 uv sync
 ```
+if doesn't work use
+```bash
+uv add --from-requirements requirements.txt
+uv sync
+```
 You can install this server in Claude Desktop and interact with it right away by running:
 ```bash
 uv run mcp install server.py
@@ -116,4 +121,5 @@ pokemon/
 ├─ pyproject.toml    # Project dependencies 
 ├─ uv.lock           # Dependency lock file
 └─ README.md         # Documentation
+
 
