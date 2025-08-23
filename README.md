@@ -44,7 +44,7 @@ irm https://astral.sh/uv/install.ps1 | iex
 Clone the repository:
 ```bash
 git clone https://github.com/MajedAlsarwani/Pokemon_MCP
-cd pokemon
+cd into folder 
 ```
 Install dependencies and create the virtual environment:
 ```bash
@@ -116,3 +116,4 @@ pokemon/
 ├─ pyproject.toml    # Project dependencies 
 ├─ uv.lock           # Dependency lock file
 └─ README.md         # Documentation
+
